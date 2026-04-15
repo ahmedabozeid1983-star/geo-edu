@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Services - GEO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">GEO</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="opportunities.html">Opportunities</a>
+<a href="apply.html">Apply</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="info">
+
+<h2>Our Services</h2>
+
+<h3>For Schools</h3>
+
+<p>
+We help schools recruit exceptional teachers, school leaders, and education professionals.
+</p>
+
+
+<h3>For Educators</h3>
+
+<p>
+We support educators in finding meaningful international career opportunities.
+</p>
+
+
+<h3>Candidate Screening</h3>
+
+<p>
+Our recruitment process ensures high-quality candidates through rigorous vetting and verification.
+</p>
+
+</section>
+
+
+<footer>
+
+<p>© GEO – Global Education Opportunities</p>
+
+</footer>
+
+</body>
+
+</html>

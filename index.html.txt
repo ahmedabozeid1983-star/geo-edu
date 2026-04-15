@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>GEO - Global Education Opportunities</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">GEO</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="opportunities.html">Opportunities</a>
+<a href="apply.html">Apply</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h2>Empowering Educators. Elevating Schools.</h2>
+
+<p>
+Global Education Opportunities connects talented educators with schools worldwide.
+</p>
+
+<a class="button" href="apply.html">Apply Now</a>
+
+</section>
+
+
+<section class="info">
+
+<h2>Who We Are</h2>
+
+<p>
+GEO – Global Education Opportunities is an international recruitment agency dedicated to connecting schools with passionate and highly qualified educators.
+</p>
+
+</section>
+
+
+<section class="features">
+
+<div class="card">
+<h3>Global Network</h3>
+<p>We partner with schools and educators worldwide.</p>
+</div>
+
+<div class="card">
+<h3>Quality Recruitment</h3>
+<p>Rigorous screening ensures top teaching talent.</p>
+</div>
+
+<div class="card">
+<h3>Trusted Partnerships</h3>
+<p>We build strong relationships with schools and teachers.</p>
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© GEO – Global Education Opportunities</p>
+
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Opportunities - GEO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">GEO</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="opportunities.html">Opportunities</a>
+<a href="apply.html">Apply</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="info">
+
+<h2>Current Opportunities</h2>
+
+<p>
+Job opportunities submitted by schools will appear here after approval.
+</p>
+
+<p>
+Teachers can check this page regularly for new international teaching opportunities.
+</p>
+
+</section>
+
+
+<footer>
+
+<p>© GEO – Global Education Opportunities</p>
+
+</footer>
+
+</body>
+
+</html>
